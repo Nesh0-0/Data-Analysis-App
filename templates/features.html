@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features </title>
+</head>
+<body>
+    
+
+    <h1>Feature Selection</h1>
+    
+    <form method="POST" action="/success">
+        
+        <p>Select Features:</p>
+        
+        {% for column in columns %}
+        <label>
+            <input type="checkbox" name="selected_features" value="{{ column }}">
+            {{ column }}
+        </label><br>
+        {% endfor %}
+        
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

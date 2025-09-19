@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Box Plots</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <h1>Box Plots</h1>
+
+    {% for plot in box_plots %}
+        {{ plot | safe }}
+    {% endfor %}
+</body>
+</html>

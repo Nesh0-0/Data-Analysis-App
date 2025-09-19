@@ -1,0 +1,62 @@
+<html>
+<head>
+	<title>success</title>
+</head>
+<body>
+	<!-- <p><p style="color:green;"> File uploaded successfully!! </p></p>
+	<p><b>File Name: </b> <b>{{name}}</b></p>
+	<form action="/show_data" target="_blank">
+        <input type="submit" value="Show CSV"/>
+    </form> -->
+	<a href="/features"> Feature Selection</a>
+	<a href="/box_plots"> Box Plots</a>
+	<a href="/confusion_matrix"> Confusion Matrix</a>
+	<a href="/predict"> Predict</a>
+
+	<h3>Sample Data</h3>
+	{{data|safe}}
+
+	<h3>Stats</h3>
+	{{mean|safe}}
+
+	<h3>Skewness</h3>       
+	{{skew|safe}}
+	
+	<h3>Kurtosis</h3>
+	{{kurtosis|safe}}
+
+	<h3>Covariance</h3>
+	{{covariance|safe}}
+	
+	<h3>Correlation</h3>
+	{{correlation|safe}}
+
+	<!-- <h3>Category distribution</h3>
+	{{grouped_data|safe}}
+
+	<h3>Class wise mean</h3>
+	{{grouped_mean|safe}} -->
+
+	<h3>Class wise skew</h3>
+	{{grouped_skew|safe}}
+
+	<h3>Class wise kurt</h3>
+	{{grouped_kurt|safe}}
+
+	<h3>Class wise stats</h3>
+	{{grouped_stats|safe}}
+
+	
+
+	
+
+	<h3>Class wise cov</h3>
+	{{grouped_cov|safe}}
+
+	<h3>Class wise corr</h3>
+	{{grouped_corr|safe}}
+	
+	
+
+</body>
+</html>
